@@ -15,6 +15,7 @@ export class Order {
 
     addProduct(product: Product){
         this.products.push(product)
+        console.log("hello")
     }
 
     getProduct(){
