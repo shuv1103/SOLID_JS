@@ -29,25 +29,6 @@ export class Order {
     calculatePricing(){
         return this.products.reduce((total, product) => total + product.price, 0)  
     }
-
-    generateInvoice(){
-        console.log(`
-            Invoice Date: ${new Date().toDateString()})
-            -------------------------------------------
-            Product Name\tPrice
-            `)
-            this.products.forEach(product => {
-                console.log(`${product.name}\t${product.price}`)
-            })
-            console.log(`-------------------------------------------
-            Total: ${this.calculatePricing()}`)
-    }
-
-    processPayment(){
-        console.log("Processing payment");
-        console.log("Payment successful");
-        console.log("Added to Account system");
-        console.log("Email sent to customer")
-    }   
+  
 }
 
